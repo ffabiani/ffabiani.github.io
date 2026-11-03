@@ -2,6 +2,9 @@
 # Entries are in CV order (newest first); labels [P#], [J#], [C#] count down
 # automatically, so they match the numbering in the CV.
 preprints:
+- authors: Y. Zhang, C. Yu, and F. Fabiani
+  title: Identification of switched ARMAX systems via log-sum-exp smoothing with adaptive annealing
+  venue: ” submitted to the IEEE Transactions on Automatic Control, 2026.
 - authors: S. Shahi, J. Frey, F. Fabiani, M. Diehl, and M. Zanon
   title: 'A heuristic for optimal coordination of autonomous vehicles: Real-time algorithms'
   venue: submitted to the IEEE Transactions on Intelligent Transportation Systems, 2026. (Available at arxiv.org/abs/2610.37632)
